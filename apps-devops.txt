@@ -1,0 +1,14 @@
+Git.Git;--accept-package-agreements --accept-source-agreements
+TortoiseGit.TortoiseGit;--accept-package-agreements --accept-source-agreements
+Microsoft.VisualStudioCode;--accept-package-agreements --accept-source-agreements
+python.python.3;--accept-package-agreements --accept-source-agreements
+WinMerge.WinMerge;--accept-package-agreements --accept-source-agreements
+PuTTY.PuTTY;--accept-package-agreements --accept-source-agreements
+Helm.Helm;--accept-package-agreements --accept-source-agreements
+Microsoft.AzureCLI;--accept-package-agreements --accept-source-agreements
+Microsoft.Azure.StorageExplorer;--accept-package-agreements --accept-source-agreements
+Microsoft.Azure.AZCopy.10;--accept-package-agreements --accept-source-agreements
+Docker.DockerDesktop;--accept-package-agreements --accept-source-agreements
+Hashicorp.Terraform;--accept-package-agreements --accept-source-agreements
+# Neovim.Neovim;--accept-package-agreements --accept-source-agreements
+# Microsoft.WSL;--accept-package-agreements --accept-source-agreements

@@ -1,46 +1,15 @@
 ::## run in administrator terminal
 
-::## Git
-winget install -e --id Git.Git
-winget install -e --id TortoiseGit.TortoiseGit
+@echo off
+setlocal
 
+for /f "eol=# tokens=1,* delims=;" %%a in (apps-devops.txt) do (
+    if /i not "%%b"=="INSTALL_SKIP" (
+        winget install -e --id %%a %%b
+    )
+)
 
+endlocal
 
-::## ides & code
-winget install -e --id Microsoft.VisualStudioCode
-::## Install "latest Python"
-winget install python3
-
-::## winmerge
-winget install -e --id WinMerge.WinMerge
-
-::## Neovim
-::## winget install -e --id Neovim.Neovim
-
-
-::## SSH
-winget install -e --id PuTTY.PuTTY
-
-::## Helm for Kubernetes
-winget install Helm.Helm
-
-
-::## Azure 
-winget install -e --id Microsoft.AzureCLI
-winget install -e --id Microsoft.Azure.StorageExplorer
-winget install -e --id Microsoft.Azure.AZCopy.10
-
-::## Docker Desktop
-winget install -e --id Docker.DockerDesktop
-
-
-::## Terraform
-winget install -e --id Hashicorp.Terraform
-
-
-::### ==========================
-::## optional, uncomment to run
-::### ==========================
-
-::## install ubuntu in wsl2
-::## winget install --id=Microsoft.WSL  -e
+;;## Upgrade all packages
+winget upgrade --all

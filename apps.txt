@@ -1,0 +1,14 @@
+slack;--source msstore --accept-package-agreements --accept-source-agreements
+clickup;--source msstore --accept-package-agreements --accept-source-agreements
+7zip;--source msstore --accept-package-agreements --accept-source-agreements
+peazip;--source msstore --accept-package-agreements --accept-source-agreements
+powertoys;--source msstore --accept-package-agreements --accept-source-agreements
+rustdesk;--accept-package-agreements --accept-source-agreements
+anydesk.anydesk;--accept-package-agreements --accept-source-agreements
+google.chrome;--accept-package-agreements --accept-source-agreements
+notepad++;--accept-package-agreements --accept-source-agreements
+ONLYOFFICE.DesktopEditors;--accept-package-agreements --accept-source-agreements
+zoom;--source msstore --accept-package-agreements --accept-source-agreements
+paint.net;--source winget --accept-package-agreements --accept-source-agreements
+Google.CredentialProviderForWindows;--source winget --accept-package-agreements --accept-source-agreements
+notion;INSTALL_SKIP
